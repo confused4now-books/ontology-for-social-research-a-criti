@@ -119,83 +119,24 @@ However, we cannot treat these four features lightly as they have serious implic
 ## 3.6 Conclusion: From Philosophical Foundations to Ontological Analysis
 
 This chapter has set out the stratified ontology on which the rest of the book builds, together with the account of emergence and of unobservable mechanisms that goes with it, and the features that make social reality more demanding to study than nature.
+
 Each of these has consequences for methods. Stratification means that methods differ in the domain to which they give access. Measurement and documentation produce evidence about the Empirical, reconstruction  of what took place give access to the Actual, and the Real is reached by retroduction from both (section 3.4.2). If we draw our first direct method implications for this, we might say that a method should therefore be matched to its object by asking where in the three domains the object lies and what evidence the mechanisms named by theory would leave there. That question cuts across the division between quantitative and qualitative methods, since methods of either kind can supply evidence about more than one domain. This is complemented by the concept of emergence, which, for methods, means that the level at which evidence is gathered must correspond to the level at which the properties of the object exist, so for example evidence that is gathered only from individuals, will inform how an emergent property functions only through an explanation of how that property arises from their relations and acts back on them. The other features of social reality add requirements of their own. Conceptual mediation calls for methods that give access to the meanings through which mechanisms operate, historical development for designs that follow processes over time, and reflexivity for attention to the ways in which research itself enters what it studies.
+
 Now that we know how the study of social objects is greatly complicated by the particular properties of society and social activity itself, and we recognise we need to be able to identify an object to derive the adequate methods for its study from is characteristics, the big, unanswered question is, how do we arrive at a specified research object? Fortunately, this will be addressed in Chapter 4.
 
 ## References
 
-Archer, M. S. (1995). *Realist social theory: The morphogenetic approach*. Cambridge University Press.
-
-Archer, M. S. (1996). *Culture and agency: The place of culture in social theory* (Revised edition). Cambridge University Press.
-
-Archer, M. S. (2003). *Structure, agency and the internal conversation*. Cambridge University Press.
-
-Archer, M. S., Bhaskar, R., Collier, A., Lawson, T., & Norrie, A. (Eds.). (1998). *Critical realism: Essential readings*. Routledge.
-
-Berger, P. L., & Luckmann, T. (1966). *The social construction of reality: A treatise in the sociology of knowledge*. Anchor Books.
-
-Bhaskar, R. (1975). *A realist theory of science*. Leeds Books.
-
-Bhaskar, R. (1979). *The possibility of naturalism: A philosophical critique of the contemporary human sciences*. Harvester Press.
-
-Bhaskar, R. (1993). *Dialectic: The pulse of freedom*. Verso.
-
-Blaikie, N. (2007). *Approaches to social enquiry: Advancing knowledge* (2nd ed.). Polity.
-
-Bourdieu, P., & Passeron, J. C. (1977). *Reproduction in education, society and culture*. Sage.
-
-Carnap, R. (1928). *Der logische Aufbau der Welt*. Felix Meiner Verlag.
-
-Cartwright, N. (1989). *Nature’s capacities and their measurement*. Oxford University Press.
-
-Collier, A. (1994). *Critical realism: An introduction to Roy Bhaskar’s philosophy*. Verso.
-
-Cooper, H. (1998). *Synthesizing research: A guide for literature reviews* (3rd ed.). Sage.
-
-Danermark, B., Ekström, M., Jakobsen, L., & Karlsson, J. C. (2002). *Explaining society: Critical realism in the social sciences*. Routledge.
-
-Dewey, J. (1938). *Logic: The theory of inquiry*. Henry Holt and Company.
-
-Elder-Vass, D. (2010). *The causal power of social structures: Emergence, structure and agency*. Cambridge University Press.
-
-Emirbayer, M., & Mische, A. (1998). What is agency? *American Journal of Sociology*, 103(4), 962-1023.
-
-Foucault, M. (1977). *Discipline and punish: The birth of the prison* (A. Sheridan, Trans.). Pantheon Books.
-
-Foucault, M. (1980). *Power/knowledge: Selected interviews and other writings, 1972–1977* (C. Gordon, Ed.). Pantheon Books.
-
-Giddens, A. (1984). *The constitution of society: Outline of the theory of structuration*. University of California Press.
-
-Hayward, C., & Lukes, S. (2008). Nobody to shoot? Power, structure, and agency: A dialogue. *Journal of Power*, 1(1), 5-20.
-
-Hegel, G. W. F. (1977). *Phenomenology of spirit* (A. V. Miller, Trans.). Oxford University Press. (Original work published 1807)
-
-Hempel, C. G. (1965). *Aspects of scientific explanation and other essays in the philosophy of science*. Free Press.
-
-James, W. (1907). *Pragmatism: A new name for some old ways of thinking*. Longmans, Green, and Co.
-
-Kuhn, T. S. (1962). *The structure of scientific revolutions*. University of Chicago Press.
-
-Lareau, A. (2011). *Unequal childhoods: Class, race, and family life* (2nd ed.). University of California Press.
-
-Lawson, T. (1997). *Economics and reality*. Routledge.
-
-Lincoln, Y. S., & Guba, E. G. (1985). *Naturalistic inquiry*. Sage.
-
-Lukes, S. (2005). *Power: A radical view* (2nd ed.). Palgrave Macmillan.
-
-Martin, J. (2002). *Organizational culture: Mapping the terrain*. Sage.
-
-Marx, K. (1976). *Capital: A critique of political economy* (Vol. 1, B. Fowkes, Trans.). Penguin Books. (Original work published 1867)
-
-Pawson, R., & Tilley, N. (1997). *Realistic evaluation*. Sage.
-
-Petticrew, M., & Roberts, H. (2006). *Systematic reviews in the social sciences: A practical guide*. Blackwell.
-
-Sayer, A. (2000). *Realism and social science*. Sage.
-
-Schein, E. H. (2010). *Organizational culture and leadership* (4th ed.). Jossey-Bass.
-
-Schwandt, T. A. (2000). Three epistemological stances for qualitative inquiry: Interpretivism, hermeneutics, and social constructionism. In N. K. Denzin & Y. S. Lincoln (Eds.), *Handbook of qualitative research* (2nd ed., pp. 189-213). Sage.
-
-Suppe, F. (Ed.). (1977). *The structure of scientific theories* (2nd ed.). University of Illinois Press.
+Archer, M. S. (1995). Realist social theory: The morphogenetic approach. Cambridge University Press.
+Bhaskar, R. (1975). A realist theory of science. Leeds Books.
+Bhaskar, R. (1979). The possibility of naturalism: A philosophical critique of the contemporary human sciences. Harvester Press.
+Bourdieu, P., & Passeron, J.-C. (1977). Reproduction in education, society and culture (R. Nice, Trans.). Sage.
+Coleman, J. S. (1990). Foundations of social theory. Harvard University Press.
+Collier, A. (1994). Critical realism: An introduction to Roy Bhaskar's philosophy. Verso.
+Danermark, B., Ekström, M., Jakobsen, L., & Karlsson, J. C. (2002). Explaining society: Critical realism in the social sciences. Routledge.
+Elder-Vass, D. (2010). The causal power of social structures: Emergence, structure and agency. Cambridge University Press.
+Hedström, P., & Swedberg, R. (Eds.). (1998). Social mechanisms: An analytical approach to social theory. Cambridge University Press.
+Lareau, A. (2011). Unequal childhoods: Class, race, and family life (2nd ed.). University of California Press.
+Martin, J. (2002). Organizational culture: Mapping the terrain. Sage.
+Sayer, A. (2000). Realism and social science. Sage.
+Schein, E. H. (2010). Organizational culture and leadership (4th ed.). Jossey-Bass.
+Spinoza, B. (1985). Ethics. In E. Curley (Ed. & Trans.), The collected works of Spinoza (Vol. 1). Princeton University Press. (Original work published 1677)
