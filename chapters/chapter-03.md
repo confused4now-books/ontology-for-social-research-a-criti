@@ -2,7 +2,7 @@
 topic: "methods, social ontology, critical realism, social sciences"
 ---
 
-# Chapter 3: Reality and the Problem of Unobservables
+# Chapter 3: Stratified Reality, Emergence, and the Problem of Unobservables
 
 ## 3.1 Introduction: From Philosophical Foundations to Ontological Practice
 
