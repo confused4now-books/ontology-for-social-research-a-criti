@@ -114,7 +114,6 @@ For methods, the result of the chapter is that they come at the end of the steps
 The four chapters that constitute Part II of this book each examine one of the four social ontological debates in sustained detail. They proceed through a consistent structure, establishing the philosophical depth of the debate, mapping the positions the debate admits, and the explanatory burdens each position creates, developing diagnostic questions for locating positions among them, and applying those questions to significant theoretical positions, because building analytical capability requires encountering the same framework in different substantive domains. The debates differ from one another in what they are about; the analytical tools for engaging with them are the same.
 
 ## References
-
 Althusser, L. (1969). For Marx (B. Brewster, Trans.). Allen Lane. (Original work published 1965)
 Althusser, L., & Balibar, É. (1970). Reading Capital (B. Brewster, Trans.). New Left Books. (Original work published 1965)
 Bhaskar, R. (1975). A realist theory of science. Leeds Books.
