@@ -117,24 +117,41 @@ The four chapters that constitute Part II of this book each examine one of the f
 ## References
 
 Althusser, L. (1969). For Marx (B. Brewster, Trans.). Allen Lane. (Original work published 1965)
+
 Althusser, L., & Balibar, É. (1970). Reading Capital (B. Brewster, Trans.). New Left Books. (Original work published 1965)
+
 Bhaskar, R. (1975). A realist theory of science. Leeds Books.
+
 Bhaskar, R. (1979). The possibility of naturalism: A philosophical critique of the contemporary human sciences. Harvester Press.
+
 Bhaskar, R. (1993). Dialectic: The pulse of freedom. Verso.
+
 Blaikie, N. (2007). Approaches to social enquiry: Advancing knowledge (2nd ed.). Polity Press.
 Cartwright, N., & Hardie, J. (2012). Evidence-based policy: A practical guide to doing it better. Oxford University Press.
+
 Collier, A. (1994). Critical realism: An introduction to Roy Bhaskar's philosophy. Verso.
+
 Cooper, H. (1998). Synthesizing research: A guide for literature reviews (3rd ed.). Sage.
+
 Danermark, B., Ekström, M., Jakobsen, L., & Karlsson, J. C. (2002). Explaining society: Critical realism in the social sciences. Routledge.
+
 Foucault, M. (1977). Nietzsche, genealogy, history. In D. F. Bouchard (Ed.), Language, counter-memory, practice: Selected essays and interviews (D. F. Bouchard & S. Simon, Trans., pp. 139–164). Cornell University Press.
+
 Foucault, M. (1980). Power/knowledge: Selected interviews and other writings, 1972–1977 (C. Gordon, Ed.). Pantheon Books.
+
 Hegel, G. W. F. (1977). Phenomenology of spirit (A. V. Miller, Trans.). Oxford University Press. (Original work published 1807)
+
 Kuhn, T. S. (1962). The structure of scientific revolutions. University of Chicago Press.
+
 Lawson, T. (1997). Economics and reality. Routledge.
+
 Lincoln, Y. S., & Guba, E. G. (1985). Naturalistic inquiry. Sage.
+
 Marx, K. (1976). Capital: A critique of political economy (Vol. 1; B. Fowkes, Trans.). Penguin. (Original work published 1867)
+
 Merton, R. K. (1965). On the shoulders of giants: A Shandean postscript. Free Press.
 Pawson, R. (2006). Evidence-based policy: A realist perspective. Sage.
+
 Petticrew, M., & Roberts, H. (2006). Systematic reviews in the social sciences: A practical guide. Blackwell.
 Sayer, A. (2000). Realism and social science. Sage.
 Schwandt, T. A. (2000). Three epistemological stances for qualitative inquiry: Interpretivism, hermeneutics, and social constructionism. In N. K. Denzin & Y. S. Lincoln (Eds.), Handbook of qualitative research (2nd ed., pp. 189–213). Sage.
