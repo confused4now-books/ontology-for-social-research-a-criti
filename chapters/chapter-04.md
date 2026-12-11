@@ -105,56 +105,35 @@ Each step is needed because it settles something the next depends on. Without si
 
 The steps also show where the levels of the architecture of Chapter 2 enter a project. A problematic runs through all of them: its ontological commitments carry through the meta-theory and theories a body of research works with into the methodologies and methods it treats as appropriate, which is why situating begins with social ontology and reads the other levels from there. The research problem is stated at the first two levels. Its claim that part of the object has been left out is a claim in social ontology about what the object can consist of, and it carries with it a meta-theory, the form that any explanation of the object must take and the units through which it can be studied. The research question is where theory enters, since answering it requires naming the mechanisms claimed to produce the outcome in the domain under study, and those claims are what evidence from that domain can contradict. Methodology and methods follow from the question once theory has specified its object. The specification states what would have to be observed for the account to be examined, which sets the strategy of investigation, and methods are the techniques that can produce those observations. Each level of the design therefore rests on the steps set out in this section, and the four debates of Part II supply the positions on which those steps rest. Each chapter in Part II sets out a debate and the positions it admits, together with diagnostic questions for locating those positions in existing research, which are the questions situating puts to a literature. Part III then takes the steps up again in full.
 
-4.8 Conclusion
+## 4.8 Conclusion
+
 This chapter has addressed how a researcher finds the object of a study. It distinguished the object from the topic and showed that moving from one to the other means reaching below what has been observed, by way of existing research arranged by discipline and tradition. It showed that each of the major traditions of literature review reads that research for something different, and introduced ontological situating as the reading that asks what a study presupposes about social reality. Situating is carried out through the distinction between thematic and ontological reading, and it is organised along four social ontological debates, ordered from the most concrete to the most abstract, each building on those before it. It remains a fallible heuristic, most valuable as a discipline of reflexive self-examination about what one’s own position enables and forecloses. Finally, it showed how a research project under this approach begins: situating reads the problematics within which existing research and one’s own work are conducted, and the research problem and the research question are formed from what those problematics leave out of the object. Part III returns to these steps.
+
 For methods, the result of the chapter is that they come at the end of the steps it has described, and that they also form part of what situating reads. The methods of a body of research are often the clearest evidence of its problematic, since a method registers only what its unit of analysis and its form of evidence allow, and a literature that relies on one kind of method has frequently settled its ontological commitments through that choice. Reading methods in this way connects situating to the argument of Chapter 1: what a body of research presents as a gap in its findings may be a limit of its methods, and closing it may require a different specification of the object rather than a further application of the same technique. In a researcher’s own project, a method gains its justification from the research problem and the research question formed through situating, and Part III shows how that justification is worked out.
 
 The four chapters that constitute Part II of this book each examine one of the four social ontological debates in sustained detail. They proceed through a consistent structure, establishing the philosophical depth of the debate, mapping the positions the debate admits, and the explanatory burdens each position creates, developing diagnostic questions for locating positions among them, and applying those questions to significant theoretical positions, because building analytical capability requires encountering the same framework in different substantive domains. The debates differ from one another in what they are about; the analytical tools for engaging with them are the same.
 
 ## References
 
-Althusser, L. (1970). For Marx (B. Brewster, Trans.). Vintage Books. (Original work published 1965)
-
-Archer, M. S. (1995). Realist social theory: The morphogenetic approach. Cambridge University Press.
-
+Althusser, L. (1969). For Marx (B. Brewster, Trans.). Allen Lane. (Original work published 1965)
+Althusser, L., & Balibar, É. (1970). Reading Capital (B. Brewster, Trans.). New Left Books. (Original work published 1965)
 Bhaskar, R. (1975). A realist theory of science. Leeds Books.
-
 Bhaskar, R. (1979). The possibility of naturalism: A philosophical critique of the contemporary human sciences. Harvester Press.
-
 Bhaskar, R. (1993). Dialectic: The pulse of freedom. Verso.
-
-Blaikie, N. (2007). Approaches to social enquiry (2nd ed.). Polity Press.
-
-Collier, A. (1994). Critical realism: An introduction to Roy Bhaskar’s philosophy. Verso.
-
+Blaikie, N. (2007). Approaches to social enquiry: Advancing knowledge (2nd ed.). Polity Press.
+Cartwright, N., & Hardie, J. (2012). Evidence-based policy: A practical guide to doing it better. Oxford University Press.
+Collier, A. (1994). Critical realism: An introduction to Roy Bhaskar's philosophy. Verso.
 Cooper, H. (1998). Synthesizing research: A guide for literature reviews (3rd ed.). Sage.
-
-Danermark, B., Ekstrom, M., Jakobsen, L., and Karlsson, J. C. (2002). Explaining society: Critical realism in the social sciences. Routledge.
-
-Foucault, M. (1977). Discipline and punish: The birth of the prison. Pantheon Books.
-
-Foucault, M. (1980). Power/knowledge: Selected interviews and other writings, 1972-1977 (C. Gordon, Ed.). Pantheon Books.
-
-Giddens, A. (1984). The constitution of society: Outline of the theory of structuration. University of California Press.
-
-Hegel, G. W. F. (1807/1977). Phenomenology of spirit (A. V. Miller, Trans.). Oxford University Press.
-
+Danermark, B., Ekström, M., Jakobsen, L., & Karlsson, J. C. (2002). Explaining society: Critical realism in the social sciences. Routledge.
+Foucault, M. (1977). Nietzsche, genealogy, history. In D. F. Bouchard (Ed.), Language, counter-memory, practice: Selected essays and interviews (D. F. Bouchard & S. Simon, Trans., pp. 139–164). Cornell University Press.
+Foucault, M. (1980). Power/knowledge: Selected interviews and other writings, 1972–1977 (C. Gordon, Ed.). Pantheon Books.
+Hegel, G. W. F. (1977). Phenomenology of spirit (A. V. Miller, Trans.). Oxford University Press. (Original work published 1807)
 Kuhn, T. S. (1962). The structure of scientific revolutions. University of Chicago Press.
-
-Lakatos, I. (1978). The methodology of scientific research programmes: Philosophical papers volume 1. Cambridge University Press.
-
-Laudan, L. (1977). Progress and its problems: Towards a theory of scientific growth. University of California Press.
-
 Lawson, T. (1997). Economics and reality. Routledge.
-
-Lincoln, Y. S. and Guba, E. G. (1985). Naturalistic inquiry. Sage.
-
-Marx, K. (1867/1976). Capital: A critique of political economy, Vol. 1 (B. Fowkes, Trans.). Penguin Books.
-
-Massey, D. (2018). Power-geometry and a progressive sense of place. In The Doreen Massey reader (pp. 149–158). Agenda Publishing. (Original work published 1993)
-
-Petticrew, M. and Roberts, H. (2006). Systematic reviews in the social sciences: A practical guide. Blackwell.
-
+Lincoln, Y. S., & Guba, E. G. (1985). Naturalistic inquiry. Sage.
+Marx, K. (1976). Capital: A critique of political economy (Vol. 1; B. Fowkes, Trans.). Penguin. (Original work published 1867)
+Merton, R. K. (1965). On the shoulders of giants: A Shandean postscript. Free Press.
+Pawson, R. (2006). Evidence-based policy: A realist perspective. Sage.
+Petticrew, M., & Roberts, H. (2006). Systematic reviews in the social sciences: A practical guide. Blackwell.
 Sayer, A. (2000). Realism and social science. Sage.
-
-Schwandt, T. A. (2000). Three epistemological stances for qualitative inquiry: Interpretivism, hermeneutics, and social constructionism. In N. K. Denzin and Y. S. Lincoln (Eds.), Handbook of qualitative research (2nd ed., pp. 189-213). Sage.
+Schwandt, T. A. (2000). Three epistemological stances for qualitative inquiry: Interpretivism, hermeneutics, and social constructionism. In N. K. Denzin & Y. S. Lincoln (Eds.), Handbook of qualitative research (2nd ed., pp. 189–213). Sage.
