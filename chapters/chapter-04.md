@@ -116,6 +116,7 @@ The four chapters that constitute Part II of this book each examine one of the f
 
 ## References
 
+
 Althusser, L. (1969). For Marx (B. Brewster, Trans.). Allen Lane. (Original work published 1965)
 
 Althusser, L., & Balibar, É. (1970). Reading Capital (B. Brewster, Trans.). New Left Books. (Original work published 1965)
