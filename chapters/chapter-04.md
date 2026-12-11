@@ -150,8 +150,11 @@ Lincoln, Y. S., & Guba, E. G. (1985). Naturalistic inquiry. Sage.
 Marx, K. (1976). Capital: A critique of political economy (Vol. 1; B. Fowkes, Trans.). Penguin. (Original work published 1867)
 
 Merton, R. K. (1965). On the shoulders of giants: A Shandean postscript. Free Press.
+
 Pawson, R. (2006). Evidence-based policy: A realist perspective. Sage.
 
 Petticrew, M., & Roberts, H. (2006). Systematic reviews in the social sciences: A practical guide. Blackwell.
+
 Sayer, A. (2000). Realism and social science. Sage.
+
 Schwandt, T. A. (2000). Three epistemological stances for qualitative inquiry: Interpretivism, hermeneutics, and social constructionism. In N. K. Denzin & Y. S. Lincoln (Eds.), Handbook of qualitative research (2nd ed., pp. 189–213). Sage.
