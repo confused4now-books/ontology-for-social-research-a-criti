@@ -5,7 +5,7 @@
 ## Authors
 
 - Brandon Sommer ([GitHub](https://github.com/confused4now))
-- Caroline Laschkolnig
+- Caroline Laschkolnig ([GitHub](https://github.com/BrandonAndCaroline))
 
 ## Editors
 
@@ -13,13 +13,11 @@
 
 ## Contributors
 
-5 people have contributed so far.
+3 people have contributed so far.
 
 | Contributor | Contributions | Pages | References |
 | --- | --- | --- | --- |
 | Alec Gordon | 1 edit | [[chapters/chapter-02\|Chapter 2: Ontology, Epistemology, Causality, and Emergence]] | — |
-| BrandonAndCaroline ([GitHub](https://github.com/BrandonAndCaroline)) | 29 edits | [[chapters/chapter-01\|Chapter 1: Introduction to Ontological Analysis in Social Research]], [[chapters/chapter-02\|Chapter 2: Ontology, Epistemology, Causality, and Emergence]], [[chapters/introduction\|Introduction]] | [#56](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/56) [#57](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/57) [#58](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/58) [#59](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/59) [#60](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/60) [#61](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/61) [#63](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/63) [#64](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/64) [#65](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/65) [#73](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/73) [#74](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/74) [#75](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/75) [#77](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/77) [#78](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/78) [#79](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/79) [#92](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/92) [#93](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/93) [#94](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/94) [#96](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/96) [#97](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/97) [#98](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/98) [#99](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/99) [#100](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/100) [#103](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/103) [#106](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/106) [#107](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/107) [#109](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/109) [#110](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/110) [#113](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/113) |
-| Caroline | 1 edit | [[chapters/introduction\|Introduction]] | [#13](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/13) |
 | JesperBoon ([GitHub](https://github.com/JesperBoon)) | 2 edits | [[chapters/chapter-01\|Chapter 1: Introduction to Ontological Analysis in Social Research]] | [#86](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/86) [#91](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/91) |
 | zs | 1 edit | [[chapters/introduction\|Introduction]] | [#3](https://github.com/confused4now-books/ontology-for-social-research-a-criti/pull/3) |
 
@@ -27,15 +25,15 @@
 
 <a id="page-chapters-chapter-01"></a>
 
-**[[chapters/chapter-01\|Chapter 1: Introduction to Ontological Analysis in Social Research]]**: BrandonAndCaroline and JesperBoon
+**[[chapters/chapter-01\|Chapter 1: Introduction to Ontological Analysis in Social Research]]**: JesperBoon
 
 <a id="page-chapters-chapter-02"></a>
 
-**[[chapters/chapter-02\|Chapter 2: Ontology, Epistemology, Causality, and Emergence]]**: Alec Gordon and BrandonAndCaroline
+**[[chapters/chapter-02\|Chapter 2: Ontology, Epistemology, Causality, and Emergence]]**: Alec Gordon
 
 <a id="page-chapters-introduction"></a>
 
-**[[chapters/introduction\|Introduction]]**: BrandonAndCaroline, Caroline and zs
+**[[chapters/introduction\|Introduction]]**: zs
 
 ## How credit works
 
