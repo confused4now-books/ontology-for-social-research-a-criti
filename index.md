@@ -1,7 +1,8 @@
 ---
 topic: "methods, social ontology, critical realism, social sciences"
 authors:
-  - "Brandon Sommer"
+  - name: "Brandon Sommer"
+    github: confused4now
   - "Caroline Laschkolnig"
 ---
 
