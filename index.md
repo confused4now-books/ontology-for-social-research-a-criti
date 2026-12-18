@@ -2,8 +2,9 @@
 topic: "methods, social ontology, critical realism, social sciences"
 authors:
   - name: "Brandon Sommer"
-    github: confused4now
-  - "Caroline Laschkolnig"
+    github: ["confused4now", "BrandonAndCaroline"]
+  - name: "Caroline Laschkolnig"
+    github: "BrandonAndCaroline"
 ---
 
 # Ontology for Social Research: A Critical Introduction
