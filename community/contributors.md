@@ -5,7 +5,7 @@
 ## Authors
 
 - Brandon Sommer ([GitHub](https://github.com/confused4now))
-- Caroline Laschkolnig ([GitHub](https://github.com/BrandonAndCaroline))
+- Caroline Laschkolnig
 
 ## Editors
 
