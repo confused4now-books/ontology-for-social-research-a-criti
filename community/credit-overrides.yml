@@ -1,0 +1,5 @@
+# Credit overrides (see docs/editing-the-textbook.md, "Authors, editors and contributors").
+# One person: "Caroline" is the name Caroline Laschkolnig gave on an anonymous
+# proposal (#13); counted and shown as her.
+merge:
+  - [Caroline Laschkolnig, Caroline]
